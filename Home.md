@@ -8,6 +8,10 @@ when thing moving close:
 
 when thing moving far:
 
+pseudo code:
+
+simple code:
+
 physical sensor:
 
 use analog to simulate car moving close or far away
