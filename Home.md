@@ -5,12 +5,15 @@ From my own experience, instead of sounds,I mostly use visual and touch to help 
 
 P5JS show:
 when thing moving close:
-
+the light blue circle get bigger
 when thing moving far:
+the light blue circle get smaller
 
-pseudo code:
+sketch:
+![physical-computing-p5js](https://github.com/user-attachments/assets/5a37ab0c-2fd9-4d75-8ae7-06d9ae05519d)
 
 simple code:
+[p5js code](https://editor.p5js.org/ywang114-0726/full/SbHm9febG)
 
 physical sensor:
 
